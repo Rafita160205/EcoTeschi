@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "user_id": 2,
+        "campaign_id": 1,
+        "asistio": true,
+        "cantidad_aportada": 25,
+        "puntos_otorgados": 50,
+        "validado_por": 1,
+        "fecha_validacion": "2026-06-26 16:37:01"
+    },
+    {
+        "id": 2,
+        "user_id": 2,
+        "campaign_id": 3,
+        "asistio": true,
+        "cantidad_aportada": 1,
+        "puntos_otorgados": 70,
+        "validado_por": 1,
+        "fecha_validacion": "2026-06-26 16:37:01"
+    },
+    {
+        "id": 3,
+        "user_id": 3,
+        "campaign_id": 1,
+        "asistio": true,
+        "cantidad_aportada": 45,
+        "puntos_otorgados": 50,
+        "validado_por": 1,
+        "fecha_validacion": "2026-06-26 16:37:01"
+    },
+    {
+        "id": 4,
+        "user_id": 3,
+        "campaign_id": 4,
+        "asistio": true,
+        "cantidad_aportada": 3,
+        "puntos_otorgados": 100,
+        "validado_por": 1,
+        "fecha_validacion": "2026-06-26 16:37:01"
+    }
+]

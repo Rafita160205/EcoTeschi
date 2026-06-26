@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "user_id": 2,
+        "achievement_id": 1,
+        "fecha_obtenida": "2026-06-26 16:37:01"
+    },
+    {
+        "id": 2,
+        "user_id": 2,
+        "achievement_id": 2,
+        "fecha_obtenida": "2026-06-26 16:37:01"
+    },
+    {
+        "id": 3,
+        "user_id": 3,
+        "achievement_id": 1,
+        "fecha_obtenida": "2026-06-26 16:37:01"
+    },
+    {
+        "id": 4,
+        "user_id": 3,
+        "achievement_id": 2,
+        "fecha_obtenida": "2026-06-26 16:37:01"
+    },
+    {
+        "id": 5,
+        "user_id": 3,
+        "achievement_id": 3,
+        "fecha_obtenida": "2026-06-26 16:37:01"
+    }
+]

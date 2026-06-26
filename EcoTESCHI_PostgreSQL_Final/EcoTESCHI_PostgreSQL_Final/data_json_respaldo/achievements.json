@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "nombre": "Primer paso verde",
+        "descripcion": "Participar en tu primera campaña ambiental.",
+        "puntos_necesarios": 50,
+        "icono": "🌱"
+    },
+    {
+        "id": 2,
+        "nombre": "Brote activo",
+        "descripcion": "Acumular al menos 120 EcoPuntos.",
+        "puntos_necesarios": 120,
+        "icono": "🌿"
+    },
+    {
+        "id": 3,
+        "nombre": "Árbol joven",
+        "descripcion": "Acumular al menos 350 EcoPuntos.",
+        "puntos_necesarios": 350,
+        "icono": "🌳"
+    },
+    {
+        "id": 4,
+        "nombre": "Guardián verde",
+        "descripcion": "Acumular al menos 650 EcoPuntos.",
+        "puntos_necesarios": 650,
+        "icono": "🛡️"
+    },
+    {
+        "id": 5,
+        "nombre": "Embajador ambiental",
+        "descripcion": "Acumular al menos 1000 EcoPuntos.",
+        "puntos_necesarios": 1000,
+        "icono": "🏆"
+    }
+]

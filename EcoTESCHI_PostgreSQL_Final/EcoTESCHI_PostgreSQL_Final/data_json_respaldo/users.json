@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "nombre": "Administrador TESCHI",
+        "matricula": "ADMIN001",
+        "carrera": "Coordinación ambiental",
+        "semestre": 0,
+        "correo": "admin@teschi.edu.mx",
+        "password": "admin123",
+        "puntos": 0,
+        "nivel": "Administrador",
+        "rol": "admin",
+        "created_at": "2026-06-26 16:37:01"
+    },
+    {
+        "id": 2,
+        "nombre": "Alumno Demo",
+        "matricula": "20260001",
+        "carrera": "Ingeniería en Sistemas Computacionales",
+        "semestre": 6,
+        "correo": "alumno@teschi.edu.mx",
+        "password": "alumno123",
+        "puntos": 170,
+        "nivel": "Brote",
+        "rol": "estudiante",
+        "created_at": "2026-06-26 16:37:01"
+    },
+    {
+        "id": 3,
+        "nombre": "María Verde",
+        "matricula": "20260002",
+        "carrera": "Ingeniería Industrial",
+        "semestre": 4,
+        "correo": "maria@teschi.edu.mx",
+        "password": "maria123",
+        "puntos": 410,
+        "nivel": "Árbol Joven",
+        "rol": "estudiante",
+        "created_at": "2026-06-26 16:37:01"
+    }
+]

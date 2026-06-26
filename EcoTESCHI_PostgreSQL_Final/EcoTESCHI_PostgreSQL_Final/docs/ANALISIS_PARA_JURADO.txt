@@ -1,0 +1,42 @@
+Análisis para explicar EcoTESCHI al jurado
+=========================================
+
+Problema detectado
+------------------
+Muchas campañas ambientales universitarias se realizan con buena intención, pero fallan por falta de organización, seguimiento y motivación. A veces se publican por mensajes o listas informales, pero no queda claro quién se inscribió, quién asistió realmente, cuánto impacto se logró ni cómo reconocer a los estudiantes constantes.
+
+Solución propuesta
+------------------
+EcoTESCHI es un sistema web interactivo para la gestión de campañas ambientales universitarias. Permite registrar actividades ecológicas, inscribir participantes, controlar asistencia, asignar puntos o logros y consultar resultados por evento.
+
+Por qué cumple el reto
+----------------------
+El sistema cubre los elementos principales solicitados:
+1. Registro de actividades ecológicas.
+2. Inscripción de participantes.
+3. Control de asistencia.
+4. Acumulación de puntos y logros.
+5. Consulta de resultados por evento.
+
+Valor agregado
+--------------
+El proyecto no se queda como una lista de eventos. Agrega una experiencia universitaria interactiva con:
+- Mi Huella Verde: perfil de voluntario con historial.
+- EcoPuntos y niveles ecológicos.
+- Ranking por estudiantes y carreras.
+- Dashboard de impacto visual.
+- Modo claro/oscuro automático.
+- Mascota como guía visual.
+- Mapa del campus para ubicar campañas.
+
+Enfoque universitario
+---------------------
+La plataforma está pensada para una universidad como TESCHI. Por eso maneja carreras, semestre, matrícula, campañas por campus y ranking por carrera. Esto permite que actividades como recolección de PET, tapitas, limpieza, reforestación y reciclaje electrónico tengan seguimiento real.
+
+Frase corta para defensa
+------------------------
+EcoTESCHI no solo organiza campañas ambientales; convierte la participación estudiantil en una experiencia medible, motivadora y reconocible dentro de la universidad.
+
+Discurso breve
+--------------
+Nuestro proyecto responde al eje de Sustentabilidad y Medio Ambiente mediante un sistema web para la gestión de campañas ambientales universitarias. Detectamos que muchas actividades ecológicas tienen baja participación no por falta de interés, sino por falta de seguimiento, organización y reconocimiento. Por eso desarrollamos una plataforma que permite registrar campañas, inscribir participantes, controlar asistencia, asignar puntos o logros y consultar resultados por evento. Además, incorporamos Mi Huella Verde, un perfil de voluntario con historial que convierte la participación de cada estudiante en un proceso visible, medible y continuo.
